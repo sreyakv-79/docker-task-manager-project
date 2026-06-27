@@ -4,14 +4,7 @@ A multi-container Task Management application built using Docker and deployed on
 
 ## Project Architecture
 
-User Browser
-↓
-React Frontend Container
-↓
-Flask Backend API Container
-↓
-PostgreSQL Database Container
-
+User Browser -> React Frontend Container  -> Flask Backend API Container  -> PostgreSQL Database Container
 
 ## Tech Stack
 
